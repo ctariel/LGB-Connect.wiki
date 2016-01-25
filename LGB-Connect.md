@@ -12,4 +12,4 @@ Il a donc été décidé de refaire le travail en C# avec Visual Studio.
 
 LGB connect est divisé en deux modules : 
 - le service LGBServ : il tourne en arrière plan avec les droits LocalSystem. C'est lui qui se charge de toutes les manipulatios demandant des privilèges élevés.
-- Le programme LGCConnect : il tourne en espace utilisateur. C'est lui qui fourni l'interface, et fait les demandes au service lorsque des droits sont requis.
+- Le programme LGBConnect : il tourne en espace utilisateur. C'est lui qui fourni l'interface, et fait les demandes au service lorsque des droits sont requis.

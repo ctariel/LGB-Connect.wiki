@@ -1,5 +1,3 @@
-Welcome to the LGB-Connect wiki!
-
 LGB Connect est un module à installer sur les postes gérés par CyberGestionnaire.
 
 Pour le moment, la version 0.1.1 permet seulement de bloquer le poste et gérer les statisitiques.
